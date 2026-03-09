@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Work | Sheilla’s Wave</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #00152b; 
+            --cream: #fdf5e6; 
+            --accent: #8b0000; 
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            margin: 0; 
+            background-color: var(--navy); 
+            color: var(--cream); 
+            line-height: 1.6;
+        }
+
+        nav { padding: 40px; display: flex; justify-content: space-between; border-bottom: 1px solid rgba(253, 245, 230, 0.1); }
+        nav a { text-decoration: none; color: var(--cream); font-size: 0.7rem; letter-spacing: 3px; font-weight: 600; text-transform: uppercase; }
+
+        .container { max-width: 1100px; margin: auto; padding: 60px 20px; }
+        h1 { font-weight: 300; text-transform: uppercase; letter-spacing: 10px; text-align: center; margin-bottom: 80px; }
+
+        /* Pricing Grid */
+        .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; }
+        
+        .price-card { 
+            border: 1px solid rgba(253, 245, 230, 0.2); 
+            padding: 30px; 
+            transition: 0.4s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .price-card:hover { border-color: var(--accent); background: rgba(255,255,255,0.02); }
+
+        .tier-name { font-size: 0.7rem; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+        .price-amount { font-size: 2rem; font-weight: 600; margin: 15px 0; }
+        .deposit { font-size: 0.75rem; opacity: 0.7; font-style: italic; margin-bottom: 20px; border-bottom: 1px solid rgba(253, 245, 230, 0.1); padding-bottom: 15px; }
+
+        ul { list-style: none; padding: 0; font-size: 0.85rem; flex-grow: 1; }
+        ul li { margin-bottom: 12px; opacity: 0.8; }
+        ul li::before { content: "— "; color: var(--accent); }
+
+        /* The Forensic Section */
+        .forensic-banner { 
+            margin-top: 100px; 
+            padding: 80px 40px; 
+            text-align: center; 
+            border-top: 1px solid var(--accent);
+            border-bottom: 1px solid var(--accent);
+        }
+
+        .cta-btn { 
+            display: inline-block; 
+            border: 1px solid var(--cream); 
+            color: var(--cream); 
+            padding: 20px 60px; 
+            text-decoration: none; 
+            letter-spacing: 4px; 
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            margin-top: 50px;
+        }
+
+        .cta-btn:hover { background: var(--cream); color: var(--navy); }
+
+        @media (max-width: 600px) { h1 { font-size: 1.5rem; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">← RETURN</a>
+        <span style="letter-spacing: 5px; font-size: 0.7rem;">SHEILLA’S WAVE</span>
+    </nav>
+    
+    <div class="container">
+        <h1>SERVICES & INVESTMENT</h1>
+
+        <div class="price-grid">
+            <div class="price-card">
+                <span class="tier-name">The Ethereal Portfolio</span>
+                <div class="price-amount">KSh 10,000</div>
+                <div class="deposit">Deposit: KSh 5,000</div>
+                <ul>
+                    <li>Custom .co.ke Domain</li>
+                    <li>SSL Security Encryption</li>
+                    <li>Responsive Digital CV</li>
+                    <li>Social Media Integration</li>
+                </ul>
+            </div>
+
+            <div class="price-card" style="border-color: var(--accent);">
+                <span class="tier-name">Secure Business Hub</span>
+                <div class="price-amount">KSh 25,000</div>
+                <div class="deposit">Deposit: KSh 12,500</div>
+                <ul>
+                    <li>Multi-page Architecture</li>
+                    <li>Service Catalog</li>
+                    <li>SEO Optimization</li>
+                    <li>Lead Capture Systems</li>
+                </ul>
+            </div>
+
+            <div class="price-card">
+                <span class="tier-name">Wave Automation</span>
+                <div class="price-amount">KSh 40,000</div>
+                <div class="deposit">Deposit: KSh 20,000</div>
+                <ul>
+                    <li>Full E-Commerce Catalog</li>
+                    <li>WhatsApp Order API</li>
+                    <li>Inventory Layout</li>
+                    <li>Priority Security Support</li>
+                </ul>
+            </div>
+
+            <div class="price-card">
+                <span class="tier-name">Forensic Audit</span>
+                <div class="price-amount">KSh 7,500</div>
+                <div class="deposit">Full Payment Upfront</div>
+                <ul>
+                    <li>Vulnerability Scanning</li>
+                    <li>SSL Troubleshooting</li>
+                    <li>Performance Optimization</li>
+                    <li>Security Health Report</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="forensic-banner">
+            <h2 style="font-weight: 300; letter-spacing: 5px;">BEYOND THE AESTHETIC</h2>
+            <p style="max-width: 700px; margin: 20px auto; font-weight: 300; opacity: 0.8;">
+                "In a digital world full of vulnerabilities, your brand deserves more than just a template. As an InfoSec & Forensics specialist, I build fortresses that look like art."
+            </p>
+            <p style="font-size: 0.7rem; letter-spacing: 2px; opacity: 0.6; margin-top: 30px;">
+                ANNUAL MAINTENANCE (DOMAIN + HOSTING + SECURITY LOCK): KSh 5,000
+            </p>
+        </div>
+
+        <div style="text-align: center; padding-bottom: 100px;">
+            <a href="https://wa.me/254708727556?text=Hi%20Sheilla,%20I've%20viewed%20the%20proposal%20and%20I'm%20ready%20to%20begin." class="cta-btn">
+                Initiate Project
+            </a>
+        </div>
+    </div>
+<style>
+    /* Internal CSS - No separate file needed */
+    .objectives-wrapper {
+        background-color: #00152b; /* Navy */
+        color: #fdf5e6; /* Cream */
+        padding: 50px 20px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+    }
+
+    .obj-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .obj-card {
+        background: rgba(255, 255, 255, 0.03);
+        border-left: 4px solid #8b0000; /* Deep Red Touch */
+        padding: 20px;
+        width: 280px;
+        text-align: left;
+        transition: 0.3s;
+        border-radius: 0 10px 10px 0;
+    }
+
+    .obj-card:hover {
+        background: rgba(139, 0, 0, 0.1); /* Red tint on hover */
+        transform: scale(1.02);
+    }
+
+    .obj-card h3 {
+        color: #fdf5e6;
+        margin-top: 0;
+        font-size: 1.2rem;
+    }
+
+    .obj-card p {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        opacity: 0.8;
+    }
+
+    .badge {
+        color: #8b0000;
+        font-weight: bold;
+        font-size: 0.7rem;
+        text-transform: uppercase;
+    }
+</style>
+
+<div class="objectives-wrapper">
+    <h2 style="border-bottom: 1px solid #8b0000; display: inline-block; padding-bottom: 5px;">
+        Sheilla’s Wave Objectives
+    </h2>
+
+    <div class="obj-grid">
+        <div class="obj-card">
+            <span class="badge">Development</span>
+            <h3>Bespoke Builds</h3>
+            <p>Hand-coded, secure websites built from scratch to eliminate vulnerabilities found in standard plugins.</p>
+        </div>
+
+        <div class="obj-card">
+            <span class="badge">Accessibility</span>
+            <h3>Ethereal Style Kits</h3>
+            <p>Ready-made CSS templates allowing clients to adopt high-end aesthetics with simple copy-paste logic.</p>
+        </div>
+
+        <div class="obj-card">
+            <span class="badge">Security</span>
+            <h3>Digital Guardianship</h3>
+            <p>Managing domain lifecycles and DNS records to ensure your brand is never hijacked or squatted.</p>
+        </div>
+    </div>
+</div>
+<style>
+    .contact-footer {
+        background-color: #00152b;
+        color: #fdf5e6;
+        padding: 40px 20px;
+        text-align: center;
+        border-top: 1px solid #8b0000;
+    }
+    .social-links a {
+        color: #fdf5e6;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 0.9rem;
+        transition: 0.3s;
+        border-bottom: 1px transparent;
+    }
+    .social-links a:hover {
+        color: #8b0000;
+        border-bottom: 1px solid #8b0000;
+    }
+    .gmail-text {
+        display: block;
+        margin-top: 15px;
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+        opacity: 0.8;
+    }
+</style>
+
+<footer class="contact-footer">
+    <div class="social-links">
+        <a href="mailto:sheillacherop01@gmail.com">GMAIL</a>
+    </div>
+    <span class="gmail-text">sheillacherop01@gmail.com</span>
+    <p style="font-size: 0.6rem; margin-top: 20px; opacity: 0.5;">© 2026 SHEILLA'S WAVE • FORENSICALLY SECURED</p>
+</footer>
+<style>
+    .vault-portal {
+        padding: 80px 20px;
+        text-align: center;
+        background: #00152b;
+    }
+    .btn-vault {
+        padding: 15px 40px;
+        background: transparent;
+        color: #fdf5e6;
+        border: 2px solid #8b0000; /* Deep Red */
+        text-decoration: none;
+        font-weight: bold;
+        letter-spacing: 3px;
+        transition: 0.5s;
+        text-transform: uppercase;
+    }
+    .btn-vault:hover {
+        background: #8b0000;
+        box-shadow: 0 0 30px rgba(139, 0, 0, 0.6);
+        color: white;
+    }
+</style>
+
+<section class="vault-portal">
+    <a href="evidence.html" class="btn-vault">Enter the Evidence Vault</a>
+</section>
+</body>
+</html>

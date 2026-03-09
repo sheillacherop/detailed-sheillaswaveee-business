@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheilla’s Wave | Ethereal Security</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #8b0000; /* That deep elegant red from your image */
+            --bg-white: #ffffff;
+            --text-dark: #1a1a1a;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            margin: 0; 
+            background-color: var(--bg-white); 
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* The Lead Page Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle, rgba(255,255,255,1) 0%, rgba(250,250,250,1) 100%);
+        }
+
+        .ethereal-text {
+            font-family: 'Great Vibes', cursive;
+            font-size: 8rem; /* Big and bold like your inspo */
+            color: var(--primary-red);
+            margin: 0;
+            line-height: 1;
+            /* Suble animation to make it feel "airy" */
+            animation: fadeIn 3s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .wave-subtitle {
+            font-size: 1.2rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin-top: -20px;
+            font-weight: 300;
+            color: #555;
+        }
+
+        .cta-button {
+            margin-top: 40px;
+            padding: 15px 40px;
+            border: 1px solid var(--primary-red);
+            color: var(--primary-red);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: var(--primary-red);
+            color: white;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            .ethereal-text { font-size: 4rem; }
+            .wave-subtitle { font-size: 0.8rem; letter-spacing: 2px; }
+        }
+        /* The Ethereal Glow Effect */
+.card {
+  background: #fdf5e6; /* Your Cream color */
+  border: 1px solid rgba(0, 21, 43, 0.1); /* Faint Navy border */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Soft, expensive-looking shadow */
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Makes it 'float' like a wave */
+}
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1 class="ethereal-text">ethereal</h1>
+        <p class="wave-subtitle">Sheilla’s Wave</p>
+        <p style="max-width: 400px; margin-top: 20px; font-weight: 300; font-style: italic;">
+            "Where elite aesthetics meet Information Security."
+        </p>
+        <a href="home.html" class="cta-button">Secure Your Vision</a>
+    </section>
+
+</body>
+</html>
